@@ -193,8 +193,8 @@
     "ads": true,
     "analytics": false,
     "account": true,
-    "local_ko": "비로그인 이용자의 번호·구매·당첨 기록과 테마·알림 등 설정은 기기에 저장됩니다. 카메라·사진 접근은 QR 또는 문자 인식에 사용되며 원본 복권 사진은 서버로 전송하지 않습니다. 이 앱은 동행복권 또는 정부기관 공식 앱이 아니며 복권 판매·결제 기능을 제공하지 않습니다.",
-    "local_en": "For guests, number, purchase and prize records and theme and notification preferences stay on-device. Camera/photo access supports QR or text recognition; original ticket photos are not uploaded. This independent app is not affiliated with Donghaeng Lottery or a government agency, and does not sell tickets or process payments.",
+    "local_ko": "비로그인 이용자의 번호·구매·당첨 기록과 테마·알림 등 설정은 기기에 저장됩니다. 카메라·사진 접근은 QR 또는 문자 인식에 사용되며 원본 복권 사진은 서버로 전송하지 않습니다. 이 앱은 동행복권 또는 정부기관 공식 앱이 아니며 복권 판매·결제 기능을 제공하지 않습니다. 앱 안 당첨점 지도는 네이버 지도 SDK(네이버클라우드 Maps)를 사용하며, 지도 표시 과정에서 기기 정보·앱 이용 정보·대략적인 위치(IP 기반) 등이 네이버에 전송될 수 있습니다. 앱은 위치 권한을 사용하지 않습니다.",
+    "local_en": "For guests, number, purchase and prize records and theme and notification preferences stay on-device. Camera/photo access supports QR or text recognition; original ticket photos are not uploaded. This independent app is not affiliated with Donghaeng Lottery or a government agency, and does not sell tickets or process payments. The in-app winning-store map uses the Naver Map SDK (NAVER Cloud Maps); device information, app usage information, and approximate (IP-based) location may be sent to Naver when the map is displayed. The app does not use location permission.",
     "contact": "kjk15881588@gmail.com",
     "sections": [
       {
